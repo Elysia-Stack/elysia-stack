@@ -53,4 +53,5 @@ npm-debug.log*
 # ─── Misc ────────────────────────────────────────────────────
 PACKAGE_CONVENTIONS.md
 
-_archive/**
+
+_archived/**
