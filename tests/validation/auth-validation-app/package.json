@@ -1,0 +1,21 @@
+{
+  "name": "auth-validation-app",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "bun test",
+    "dev": "bun --watch src/app.ts"
+  },
+  "dependencies": {
+    "@elysia-stack/core": "file:../../../packages/core",
+    "@elysia-stack/logger": "file:../../../packages/logger",
+    "@elysia-stack/auth": "file:../../../packages/auth",
+    "elysia": "2.0.0-rc.7",
+    "better-auth": "~1.7.31"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": ">=5.7"
+  }
+}

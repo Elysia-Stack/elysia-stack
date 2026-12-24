@@ -1,0 +1,56 @@
+# ============================================================
+# Elysia-Stack .gitignore
+# ============================================================
+
+# ─── MoroJS subsystems (excluded from this repository) ──────
+benchmark/
+cli/
+client/
+engine/
+examples/
+migrations/
+moro/
+stacks/
+
+# ─── Dependencies ────────────────────────────────────────────
+node_modules/
+
+# ─── Build output ────────────────────────────────────────────
+dist/
+
+# ─── Bun ─────────────────────────────────────────────────────
+bun.lockb
+
+# ─── Environment & secrets ───────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ─── SQLite databases ────────────────────────────────────────
+*.db
+*.db-wal
+*.db-shm
+data/
+
+# ─── OS files ────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ─── IDE / editor ────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ─── Logs ────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+
+# ─── Release state (transient) ───────────────────────────────
+.release-state.json
+
+# ─── Misc ────────────────────────────────────────────────────
+PACKAGE_CONVENTIONS.md
+
+_archive/**

@@ -1,0 +1,19 @@
+{
+  "name": "@elysia-stack/database",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "bun x tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@elysia-stack/core": "^0.1.0"
+  },
+  "devDependencies": {
+    "@elysia-stack/core": "workspace:*",
+    "@types/bun": "latest",
+    "typescript": ">=5.7"
+  }
+}

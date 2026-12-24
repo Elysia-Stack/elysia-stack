@@ -1,0 +1,25 @@
+{
+  "name": "ecosystem-validation-app",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "test": "bun test",
+    "dev": "bun --watch src/app.ts",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate"
+  },
+  "dependencies": {
+    "@elysia-stack/core": "file:../../../packages/core",
+    "@elysia-stack/logger": "file:../../../packages/logger",
+    "@elysia-stack/auth": "file:../../../packages/auth",
+    "better-auth": "~1.7.31",
+    "drizzle-orm": "^0.44.0",
+    "elysia": "2.0.0-rc.7"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.30.0",
+    "@types/bun": "latest",
+    "typescript": ">=5.7"
+  }
+}

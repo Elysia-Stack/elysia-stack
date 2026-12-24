@@ -1,0 +1,12 @@
+{
+  "name": "create-elysia-stack",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "create-elysia-stack": "./bin/create-elysia-stack.ts"
+  },
+  "files": ["bin"],
+  "dependencies": {
+    "@elysia-stack/cli": "workspace:*"
+  }
+}

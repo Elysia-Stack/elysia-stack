@@ -1,0 +1,17 @@
+{
+  "name": "elysia-stack",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "create-elysia-stack"
+  ],
+  "scripts": {
+    "test": "bun test",
+    "typecheck": "bun x tsc --noEmit",
+    "version:sync": "bun scripts/version-sync.ts",
+    "version:check": "bun scripts/version-check.ts",
+    "docs:check": "bun scripts/docs-check.ts",
+    "verify:templates": "bun scripts/verify-templates.ts"
+  }
+}
